@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Food Store</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">🍔 Food Store</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="products.html">Products</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="cart.html">Cart</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Products Section -->
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Our Products</h2>
+
+    <div class="row">
+
+        <!-- Pizza -->
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" class="card-img-top" alt="Pizza">
+                <div class="card-body text-center">
+                    <h5>Pizza</h5>
+                    <p>₹299</p>
+                    <button class="btn btn-success" onclick="addToCart('Pizza',299)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Burger -->
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" class="card-img-top" alt="Burger">
+                <div class="card-body text-center">
+                    <h5>Burger</h5>
+                    <p>₹149</p>
+                    <button class="btn btn-success" onclick="addToCart('Burger',149)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Biryani -->
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow">
+                <img src="https://images.unsplash.com/photo-1701579231305-d84d8af9a3fd?w=500" class="card-img-top" alt="Biryani">
+                <div class="card-body text-center">
+                    <h5>Biryani</h5>
+                    <p>₹249</p>
+                    <button class="btn btn-success" onclick="addToCart('Biryani',249)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pasta -->
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow">
+                <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500" class="card-img-top" alt="Pasta">
+                <div class="card-body text-center">
+                    <h5>Pasta</h5>
+                    <p>₹199</p>
+                    <button class="btn btn-success" onclick="addToCart('Pasta',199)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sandwich -->
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow">
+                <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500" class="card-img-top" alt="Sandwich">
+                <div class="card-body text-center">
+                    <h5>Sandwich</h5>
+                    <p>₹99</p>
+                    <button class="btn btn-success" onclick="addToCart('Sandwich',99)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ice Cream -->
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" class="card-img-top" alt="Ice Cream">
+                <div class="card-body text-center">
+                    <h5>Ice Cream</h5>
+                    <p>₹79</p>
+                    <button class="btn btn-success" onclick="addToCart('Ice Cream',79)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fries -->
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow">
+                <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?w=500" class="card-img-top" alt="French Fries">
+                <div class="card-body text-center">
+                    <h5>French Fries</h5>
+                    <p>₹129</p>
+                    <button class="btn btn-success" onclick="addToCart('French Fries',129)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Juice -->
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow">
+                <img src="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=500" class="card-img-top" alt="Fresh Juice">
+                <div class="card-body text-center">
+                    <h5>Fresh Juice</h5>
+                    <p>₹89</p>
+                    <button class="btn btn-success" onclick="addToCart('Fresh Juice',89)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3 mt-5">
+    <p class="mb-0">© 2026 Food Store | All Rights Reserved</p>
+</footer>
+
+<script>
+function addToCart(name, price) {
+    alert(name + " (₹" + price + ") added to cart!");
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
